@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "Day 7 without water, so I texted your ex. She showed up with a "
-    'watering can and said, "Yeah, he does that."'
+    "Day 7, no water, so I texted your ex. She brought a watering "
+    'can: "Yeah, he does that."'
 )
 
 
